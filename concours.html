@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <link rel="stylesheet" href="code.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Concours Côte d'Ivoire 2026</title>
+
+</head>
+
+<body class="corp3">
+
+<header class="troisieme">
+
+<h1>Concours Côte d'Ivoire 2026</h1>
+
+<p>Liste complète des concours disponibles</p>
+
+</header>
+
+<div class="avec">
+
+<div class="search-box">
+
+<input type="text" id="searchInput" placeholder="Rechercher un concours" class="ins">
+
+<button onclick="rechercher()" class="cas">
+Rechercher
+</button>
+
+</div>
+
+<table class="tables">
+
+<thead>
+
+<tr class="collones">
+<th class="lignes">N°</th>
+<th class="lignes">Concours</th>
+<th class="lignes">Niveau</th>
+<th class="lignes">Date du concours</th>
+<th class="lignes">Statut</th>
+</tr>
+
+</thead>
+
+<tbody id="tableBody">
+
+</tbody>
+
+</table>
+
+</div>
+
+<footer>
+
+© 2026 - Plateforme des Concours CI
+
+</footer>
+
+<script>
+
+const concours = [
+
+{
+nom:"ENA Cycle Moyen",
+niveau:"BAC",
+date:"15 Juin 2026",
+statut:"Disponible"
+},
+
+{
+nom:"Police Nationale",
+niveau:"BAC",
+date:"20 Juin 2026",
+statut:"Disponible"
+},
+
+{
+nom:"Douane",
+niveau:"BAC+2",
+date:"25 Juin 2026",
+statut:"Disponible"
+},
+
+{
+nom:"Eaux et Forêts",
+niveau:"BEPC",
+date:"30 Juin 2026",
+statut:"Disponible"
+},
+
+{
+nom:"INFAS Infirmier",
+niveau:"BAC",
+date:"10 Juillet 2026",
+statut:"Disponible"
+}
+
+];
+
+// Génération automatique de plus de 450 concours
+
+for(let i = 1; i <= 450; i++){
+
+concours.push({
+
+nom:"Concours Administratif "+i,
+
+niveau:"BAC",
+
+date:(i % 28 + 1)+" Août 2026",
+
+statut:"Disponible"
+
+});
+
+}
+
+const tableBody = document.getElementById("tableBody");
+
+function afficher(data){
+
+tableBody.innerHTML = "";
+
+data.forEach((item,index)=>{
+
+tableBody.innerHTML += `
+
+<tr>
+
+<td>${index + 1}</td>
+
+<td>${item.nom}</td>
+
+<td>${item.niveau}</td>
+
+<td>${item.date}</td>
+
+<td>
+<span class="badge">
+${item.statut}
+</span>
+</td>
+
+</tr>
+
+`;
+
+});
+
+}
+
+afficher(concours);
+
+function rechercher(){
+
+const valeur = document
+.getElementById("searchInput")
+.value
+.toLowerCase();
+
+const resultat = concours.filter(item =>
+
+item.nom.toLowerCase().includes(valeur)
+
+);
+
+afficher(resultat);
+
+}
+
+</script>
+
+</body>
+</html>

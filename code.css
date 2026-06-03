@@ -1,0 +1,929 @@
+        .corp2{
+            margin:0;
+            padding:0;
+            font-family:Arial;
+        }
+
+        .slider{
+            width: 1200px;
+            height: 800px;
+            margin: 50px auto;
+            overflow: hidden;
+            border-radius: 15px;
+        }
+
+        .slider img{
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+    
+        }
+         .premier {
+            background-color: #2c5530;
+            color: white;
+            height: 150px;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        .menu{
+    list-style:none;
+    display:flex;
+    gap:50px;
+    margin:0;
+    height: 150px;
+}
+
+.menu li{
+    position:relative;
+}
+
+.menu a{
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+}
+.pres{
+    font-size: 30px;
+    text-align: left;
+}
+.enbas{
+    background-color: #05570e;
+    color: white;
+    
+}
+ .cadre{
+            width: 70%;
+            height: 500px;
+            background-color: #05570e;
+            color: white;
+            border-radius: 50px;
+        }
+          .deuxieme{
+            background-color: #2c5530;
+            color: white;
+            height: 150px;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+         .btn {
+            display: inline-block;
+            padding: 12px 30px;
+            background-color: #e8b4b8;
+            color: #333;
+            text-decoration: none;
+            border-radius: 25px;
+            font-weight: bold;
+            transition: background-color 0.3s;
+            border: none;
+            cursor: pointer;
+        }
+        
+        .btn:hover {
+            background-color: #d49ca0;
+        }
+        
+        .btn-primary {
+            background-color: #2c5530;
+            color: white;
+        }
+        
+        .btn-primary:hover {
+            background-color: #1e3b21;
+        }
+        
+        /* Sections */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+        
+        .section-title {
+            text-align: center;
+            font-size: 2.5rem;
+            color: #2c5530;
+            margin-bottom: 40px;
+        }
+        
+        /* Grille de produits */
+        .products-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+            gap: 30px;
+            margin-top: 20px;
+        }
+        
+        .product-card {
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
+        
+        .product-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+        
+        .product-image {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+        }
+        
+        .product-info {
+            padding: 20px;
+        }
+        
+        .product-title {
+            font-size: 1.2rem;
+            margin-bottom: 10px;
+            color: #2c5530;
+        }
+        
+        .product-description {
+            color: #666;
+            margin-bottom: 15px;
+            font-size: 0.9rem;
+        }
+        
+        .product-price {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: #2c5530;
+            margin-bottom: 15px;
+        }
+           body{
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            margin: 0;
+            padding: 0;
+        }
+
+        .container{
+            width: 80%;
+            margin: auto;
+            padding: 20px;
+        }
+
+        .couleur{
+            text-align: center;
+            color: #ff6600;
+        }
+
+        .actualite{
+            background-color: white;
+            padding: 20px;
+            margin-top: 20px;
+            border-radius: 10px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+        }
+
+        .actualite h2{
+            color: #0d1b2a;
+        }
+
+        .actualite p{
+            color: #444;
+            line-height: 1.6;
+        }
+
+        .date{
+            color: green;
+            font-size: 14px;
+        }
+
+        .lit{
+            background-color: #00b894;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .lit:hover{
+            background-color: #019875;
+        }
+              .couvre {
+            background-color: #2c5530;
+            color: white;
+            height: 150px;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+      *{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+.corp{
+    font-family:'Poppins', sans-serif;
+    background-size:cover;
+    background-position:center;
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:20px;
+}
+
+.form-container{
+    width:100%;
+    max-width:550px;
+    background:white;
+    border-radius:20px;
+    padding:35px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.4);
+}
+
+.logo{
+    text-align:center;
+    margin-bottom:25px;
+}
+
+.logo h1{
+    color:#ff6600;
+    font-size:35px;
+    margin-bottom:5px;
+}
+
+.logo p{
+    color:#555;
+    font-size:15px;
+}
+
+form label{
+    display:block;
+    margin-top:15px;
+    margin-bottom:8px;
+    font-weight:600;
+    color:#222;
+}
+
+.in,
+select,
+textarea{
+    width:100%;
+    padding:14px;
+    border:none;
+    border-radius:12px;
+    background:#f3f3f3;
+    font-size:15px;
+    outline:none;
+    transition:0.3s;
+}
+
+.in:focus,
+select:focus,
+textarea:focus{
+    background:white;
+    border:2px solid #ff6600;
+}
+
+.tarifs{
+    margin-top:25px;
+    background:#fff3e8;
+    padding:20px;
+    border-radius:15px;
+}
+
+.tarifs h3{
+    color:#ff6600;
+    margin-bottom:15px;
+}
+
+.tarifs p{
+    margin:10px 0;
+    color:#333;
+}
+
+.main{
+    width:100%;
+    padding:15px;
+    margin-top:25px;
+    border:none;
+    border-radius:12px;
+    background:linear-gradient(to right,#ff6600,#ff9900);
+    color:white;
+    font-size:18px;
+    font-weight:bold;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.main:hover{
+    transform:scale(1.03);
+}
+
+.footer{
+    text-align:center;
+    margin-top:20px;
+    color:#666;
+    font-size:13px;
+}
+
+.corp3{
+    background:#f4f7fb;
+}
+
+.troisieme{
+    background:linear-gradient(90deg,#ff7b00,#009966);
+    color:white;
+    text-align:center;
+    padding:30px;
+}
+
+.troisieme h1{
+    font-size:40px;
+}
+
+.avec{
+    width:95%;
+    max-width:1200px;
+    margin:auto;
+    margin-top:30px;
+}
+
+.search-box{
+    display:flex;
+    gap:10px;
+    margin-bottom:20px;
+}
+
+ .ins{
+    flex:1;
+    padding:15px;
+    font-size:18px;
+    border:none;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+.cas{
+    padding:15px 25px;
+    border:none;
+    background:#003399;
+    color:white;
+    font-size:18px;
+    border-radius:10px;
+    cursor:pointer;
+}
+
+.cas:hover{
+    background:#001f66;
+}
+
+.tables{
+    width:100%;
+    border-collapse:collapse;
+    background:white;
+    border-radius:10px;
+    overflow:hidden;
+    box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+.lignes{
+    background:#003399;
+    color:white;
+    padding:15px;
+    text-align:left;
+}
+
+td{
+    padding:15px;
+    border-bottom:1px solid #ddd;
+}
+
+.collones:hover{
+    background:#f1f1f1;
+}
+
+footer{
+    margin-top:40px;
+    background:#003399;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+.badge{
+    background:#009966;
+    color:white;
+    padding:5px 10px;
+    border-radius:20px;
+    font-size:14px;
+}
+    .corp4{
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            margin: 0;
+            padding: 20px;
+        }
+
+        .tai{
+            text-align: center;
+            color: darkgreen;
+        }
+
+        .conteneur{
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        .carte{
+            background-color: white;
+            width: 250px;
+            border-radius: 15px;
+            box-shadow: 0px 0px 10px gray;
+            text-align: center;
+            padding: 15px;
+        }
+
+        .carte img{
+            width: 180px;
+            height: 200px;
+            border-radius: 10px;
+            object-fit: cover;
+            border: 3px solid orange;
+        }
+
+        .tai2{
+            font-size: 20px;
+            color: darkblue;
+        }
+
+        .pai{
+            font-size: 16px;
+        }
+        .sa{
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            margin: 0;
+            padding: 0;
+        }
+
+        .contneur{
+            width: 80%;
+            margin: 40px auto;
+            background-color: white;
+            padding: 20px;
+            border-radius: 15px;
+            box-shadow: 0px 0px 10px gray;
+            text-align: center;
+        }
+
+        .do{
+            color: darkgreen;
+        }
+
+        .imag{
+            width: 250px;
+            height: 300px;
+            border-radius: 10px;
+            border: 4px solid orange;
+        }
+
+        .presi{
+            font-size: 18px;
+            line-height: 1.6;
+            text-align: justify;
+        }
+        .dit{
+    font-family: Arial, sans-serif;
+    background:#f3f3f3;
+    padding:20px;
+}
+
+.quiz-container{
+    max-width:850px;
+    margin:auto;
+    background:white;
+    padding:25px;
+    border-radius:12px;
+    box-shadow:0 0 10px rgba(0,0,0,0.2);
+}
+
+.ht{
+    text-align:center;
+    color:darkgreen;
+    margin-bottom:30px;
+}
+
+.question{
+    margin-bottom:30px;
+}
+
+.question .ht2{
+    color:#222;
+}
+
+.option{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    margin:12px 0;
+    font-size:18px;
+}
+
+.i[type="radio"]{
+    width:22px;
+    height:22px;
+    accent-color:gray;
+    cursor:pointer;
+}
+
+/* Bonne réponse */
+.correct i[type="radio"]{
+    accent-color:green;
+}
+
+/* Mauvaise réponse */
+.wrong i[type="radio"]{
+    accent-color:red;
+}
+
+.cor{
+    width:150px;
+    padding:15px;
+    background:darkgreen;
+    color:white;
+    border:none;
+    border-radius:20px;
+    font-size:18px;
+    cursor:pointer;
+}
+
+.cor:hover{
+    background:green;
+}
+.col{
+    color: white;
+    text-decoration: none;
+}
+.cv{
+  width: 400px;
+  height: 30px;
+  background-color: #05570e;
+  color: white;
+  justify-content: center;
+  align-items: center;
+}
+.cvli{
+    color: rgb(11, 18, 109);
+    text-decoration: none;
+}
+  
+    .mah{
+        border-radius:50% ;
+    }
+
+.hea{
+    height: 200px;
+    border-bottom:2px solid rgb(5, 5, 46);
+    background-color: rgb(5, 5, 46);
+    border-radius: 50px 50px 0px 0px;
+}
+.conten{
+    display:flex;
+    height:820px;
+}
+.gauche{
+    width:40%;
+    border-right:2px solid rgb(5, 5, 46);
+    background-color: rgb(212, 206, 206);
+}
+.droite{
+    width:60%;
+    background-color: #F5F0E6;
+    
+}
+.pag{
+    height: 1050px;
+    width: 900px;
+    border: 2px solid rgb(5, 5, 46);
+    border-radius: 50px;
+    
+
+}
+ .tab{
+ border-spacing: 50px;
+ }
+ .PREMIERS{
+    list-style-type: none;
+     margin-bottom: 50px;
+ }
+ .l{
+    margin-bottom: 10px;
+    text-align: center;
+ }
+ .COMPETANCES{
+    list-style-position: inside;
+ }
+  .t{
+    justify-content: center;
+    align-items: center;
+  }
+  .lig{
+    width: 70% ;
+    height: 4px;
+    margin: 20px auto;
+    background-color: black;
+  }
+  .FORMATION{
+     list-style-position: inside;
+     list-style-type: none;
+  }
+  .mapage{
+    text-align: left;
+  }
+  
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+.page{
+    background:#f5f7fb;
+}
+
+/* HERO */
+
+.hero-zone{
+    background:linear-gradient(135deg,#004aad,#0077ff);
+    color:white;
+    text-align:center;
+    padding:80px 20px;
+}
+
+.hero-title{
+    font-size:45px;
+    margin-bottom:15px;
+}
+
+.hero-highlight{
+    color:#ffd43b;
+}
+
+.hero-text{
+    max-width:700px;
+    margin:auto;
+    line-height:1.8;
+    font-size:18px;
+}
+
+.hero-button{
+    display:inline-block;
+    margin-top:25px;
+    padding:15px 35px;
+    background:white;
+    color:#004aad;
+    text-decoration:none;
+    border-radius:40px;
+    font-weight:600;
+    transition:0.3s;
+}
+
+.hero-button:hover{
+    background:#ffd43b;
+    color:black;
+}
+
+/* SECTION */
+
+.section-space{
+    padding:70px 8%;
+}
+
+.section-header{
+    text-align:center;
+    margin-bottom:50px;
+}
+
+.section-title{
+    font-size:35px;
+    color:#004aad;
+    margin-bottom:10px;
+}
+
+.section-description{
+    color:#555;
+}
+
+/* CARTES */
+
+.course-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(100px,1fr));
+    gap:25px;
+}
+
+.course-card{
+    background:white;
+    padding:30px;
+    border-radius:20px;
+    box-shadow:0 5px 20px rgba(0,0,0,0.08);
+    transition:0.3s;
+}
+
+.course-card:hover{
+    transform:translateY(-8px);
+}
+
+.course-name{
+    color:#004aad;
+    margin-bottom:15px;
+    font-size:22px;
+}
+
+.course-info{
+    color:#555;
+    line-height:1.7;
+}
+
+/* AVANTAGES */
+
+.advantage-zone{
+    background:#004aad;
+    color:white;
+}
+
+.advantage-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:25px;
+}
+
+.advantage-card{
+    background:rgba(255,255,255,0.1);
+    padding:25px;
+    border-radius:15px;
+}
+
+/* FORMULAIRE */
+
+.form-container{
+    background:white;
+    max-width:700px;
+    margin:auto;
+    padding:40px;
+    border-radius:20px;
+    box-shadow:0 5px 20px rgba(0,0,0,0.1);
+}
+
+.form-input{
+    width:100%;
+    padding:15px;
+    margin-top:15px;
+    border:1px solid #ccc;
+    border-radius:10px;
+    outline:none;
+}
+
+.form-button{
+    width:100%;
+    padding:15px;
+    margin-top:20px;
+    border:none;
+    background:#004aad;
+    color:white;
+    font-size:17px;
+    border-radius:10px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.form-button:hover{
+    background:#002f6c;
+}
+
+/* FOOTER */
+
+.footer-zone{
+    background:#111;
+    color:white;
+    text-align:center;
+    padding:25px;
+}
+.s{
+    text-decoration: none;
+    color: white;
+    padding: 1rem;
+    background-color: #05410c;
+    border-radius: 20px;
+    cursor: pointer;
+}
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+/* Ancien body remplacé */
+.page-principale{
+    height:200vh;
+    font-family:Arial, sans-serif;
+}
+
+/* Section principale */
+.zone-home{
+    width:100%;
+    height:200vh;
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+    animation:defilementPhoto 20s infinite;
+    display:flex;
+    justify-content:center;
+    align-items:flex-start;
+    text-align:center;
+    color:white;
+}
+
+/* Bloc texte */
+.boite-texte{
+    background:rgba(0,0,0,0.5);
+      width:100%;
+    height:200vh;
+    border-radius:10px;
+}
+
+.titre-home{
+    font-size:50px;
+    margin-bottom:10px;
+    font-size: 70px;
+}
+
+.description-home{
+    font-size:40px;
+
+}
+
+/* Animation des images */
+@keyframes defilementPhoto{
+
+    0%{
+        background-image:url("image/Cote-dIvoire-la-CIE-a-remis-400-millions-aux-meilleurs-eleves-1024x683.jpg");
+    }
+
+    25%{
+        background-image:url("image/bienvenue-arriere-plan-ecole-articles-elements-scolaires_149267-770.jpg");
+    }
+
+    50%{
+        background-image:url("image/18525455_804.jpg");
+    }
+
+    75%{
+        background-image:url("image/etudiant.png");
+    }
+
+    100%{
+        background-image:url("image/cote-d-ivoire-la-commission-des-affaires-economiques-et-financieres-de-l-as_qcv7jofgtjg.jpg");
+    }
+}
+.zone-contact{
+    width:100%;
+    padding:40px 20px;
+    background:rgb(2, 31, 9);
+    color:white;
+    text-align:center;
+}
+
+.titre-contact{
+    font-size:35px;
+    margin-bottom:20px;
+}
+
+.texte-contact{
+    max-width:700px;
+    margin:auto;
+    font-size:18px;
+    line-height:30px;
+    margin-bottom:30px;
+}
+
+.bloc-contact{
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+}
+
+.info-contact{
+    font-size:20px;
+    background: grey;
+    padding:15px;
+    border-radius:10px;
+}

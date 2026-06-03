@@ -1,0 +1,71 @@
+
+
+body{
+    font-family: Arial, sans-serif;
+    background:#f3f3f3;
+    padding:20px;
+}
+
+.quiz-container{
+    max-width:850px;
+    margin:auto;
+    background:white;
+    padding:25px;
+    border-radius:12px;
+    box-shadow:0 0 10px rgba(0,0,0,0.2);
+}
+
+h1{
+    text-align:center;
+    color:darkgreen;
+    margin-bottom:30px;
+}
+
+.question{
+    margin-bottom:30px;
+}
+
+.question h3{
+    color:#222;
+}
+
+.option{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    margin:12px 0;
+    font-size:18px;
+}
+
+input[type="radio"]{
+    width:22px;
+    height:22px;
+    accent-color:gray;
+    cursor:pointer;
+}
+
+/* Bonne réponse */
+.correct input[type="radio"]{
+    accent-color:green;
+}
+
+/* Mauvaise réponse */
+.wrong input[type="radio"]{
+    accent-color:red;
+}
+
+button{
+    width:100%;
+    padding:15px;
+    background:darkgreen;
+    color:white;
+    border:none;
+    border-radius:8px;
+    font-size:18px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:green;
+}
+

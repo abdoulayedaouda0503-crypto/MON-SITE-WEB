@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <link rel="stylesheet" href="code2.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Quiz Gouvernement Côte d’Ivoire</title>
+</head>
+
+<body>
+
+<div class="quiz-container">
+
+<h1>Quiz sur le Gouvernement Ivoirien 🇨🇮</h1>
+
+<form id="quizForm">
+
+<!-- QUESTION 1 -->
+<div class="question">
+<h3>1. Qui est le président de la République de la Côte d’Ivoire ?</h3>
+
+<label class="option">
+<input type="radio" name="q1" value="false">
+Laurent Gbagbo
+</label>
+
+<label class="option">
+<input type="radio" name="q1" value="true">
+Alassane Ouattara
+</label>
+
+<label class="option">
+<input type="radio" name="q1" value="false">
+Tidjane Thiam
+</label>
+</div>
+
+<!-- QUESTION 2 -->
+<div class="question">
+<h3>2. Qui est le Premier ministre de la Côte d’Ivoire ?</h3>
+
+<label class="option">
+<input type="radio" name="q2" value="true">
+Robert Beugré Mambé
+</label>
+
+<label class="option">
+<input type="radio" name="q2" value="false">
+Patrick Achi
+</label>
+
+<label class="option">
+<input type="radio" name="q2" value="false">
+Hamed Bakayoko
+</label>
+</div>
+
+<!-- QUESTION 3 -->
+<div class="question">
+<h3>3. Qui est la ministre de l’Éducation nationale ?</h3>
+
+<label class="option">
+<input type="radio" name="q3" value="true">
+Mariatou Koné
+</label>
+
+<label class="option">
+<input type="radio" name="q3" value="false">
+Kandia Camara
+</label>
+
+<label class="option">
+<input type="radio" name="q3" value="false">
+Anne Ouloto
+</label>
+</div>
+
+<!-- QUESTION 4 -->
+<div class="question">
+<h3>4. Qui est le ministre de la Défense ?</h3>
+
+<label class="option">
+<input type="radio" name="q4" value="true">
+Téné Birahima Ouattara
+</label>
+
+<label class="option">
+<input type="radio" name="q4" value="false">
+Vagondo Diomandé
+</label>
+
+<label class="option">
+<input type="radio" name="q4" value="false">
+Adama Bictogo
+</label>
+</div>
+
+<!-- QUESTION 5 -->
+<div class="question">
+<h3>5. Qui est le ministre de l’Intérieur et de la Sécurité ?</h3>
+
+<label class="option">
+<input type="radio" name="q5" value="true">
+Vagondo Diomandé
+</label>
+
+<label class="option">
+<input type="radio" name="q5" value="false">
+Adama Coulibaly
+</label>
+
+<label class="option">
+<input type="radio" name="q5" value="false">
+Mamadou Touré
+</label>
+</div>
+
+<!-- QUESTION 6 -->
+<div class="question">
+<h3>6. Qui est le ministre des Finances et du Budget ?</h3>
+
+<label class="option">
+<input type="radio" name="q6" value="true">
+Adama Coulibaly
+</label>
+
+<label class="option">
+<input type="radio" name="q6" value="false">
+Souleymane Diarrassouba
+</label>
+
+<label class="option">
+<input type="radio" name="q6" value="false">
+Bruno Koné
+</label>
+</div>
+
+<!-- QUESTION 7 -->
+<div class="question">
+<h3>7. Qui est le ministre de l’Agriculture ?</h3>
+
+<label class="option">
+<input type="radio" name="q7" value="true">
+Kobenan Kouassi Adjoumani
+</label>
+
+<label class="option">
+<input type="radio" name="q7" value="false">
+Moussa Sanogo
+</label>
+
+<label class="option">
+<input type="radio" name="q7" value="false">
+Amadou Coulibaly
+</label>
+</div>
+
+<!-- QUESTION 8 -->
+<div class="question">
+<h3>8. Qui est le président de l’Assemblée nationale ?</h3>
+
+<label class="option">
+<input type="radio" name="q8" value="false">
+Guillaume Soro
+</label>
+
+<label class="option">
+<input type="radio" name="q8" value="true">
+Adama Bictogo
+</label>
+
+<label class="option">
+<input type="radio" name="q8" value="false">
+Jeannot Ahoussou
+</label>
+</div>
+
+<!-- QUESTION 9 -->
+<div class="question">
+<h3>9. Qui est le ministre de la Communication ?</h3>
+
+<label class="option">
+<input type="radio" name="q9" value="true">
+Amadou Coulibaly
+</label>
+
+<label class="option">
+<input type="radio" name="q9" value="false">
+Mamadou Touré
+</label>
+
+<label class="option">
+<input type="radio" name="q9" value="false">
+Anne Ouloto
+</label>
+</div>
+
+<!-- QUESTION 10 -->
+<div class="question">
+<h3>10. Qui est le ministre de la Promotion de la Jeunesse ?</h3>
+
+<label class="option">
+<input type="radio" name="q10" value="true">
+Mamadou Touré
+</label>
+
+<label class="option">
+<input type="radio" name="q10" value="false">
+Bruno Koné
+</label>
+
+<label class="option">
+<input type="radio" name="q10" value="false">
+Moussa Sanogo
+</label>
+</div>
+
+<button type="button" onclick="corrigerQuiz()">
+Corriger le Quiz
+</button>
+
+</form>
+
+</div>
+
+<script>
+
+function corrigerQuiz(){
+
+    const questions = document.querySelectorAll(".question");
+
+    questions.forEach(question => {
+
+        const options = question.querySelectorAll(".option");
+        const radios = question.querySelectorAll("input");
+
+        options.forEach(option => {
+            option.classList.remove("correct");
+            option.classList.remove("wrong");
+        });
+
+        radios.forEach(radio => {
+
+            if(radio.checked){
+
+                if(radio.value === "true"){
+                    radio.parentElement.classList.add("correct");
+                }else{
+                    radio.parentElement.classList.add("wrong");
+                }
+            }
+
+            if(radio.value === "true"){
+                radio.parentElement.classList.add("correct");
+            }
+
+        });
+
+    });
+
+}
+
+</script>
+
+</body>
+</html>
