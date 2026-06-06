@@ -927,3 +927,142 @@ footer{
     padding:15px;
     border-radius:10px;
 }
+/* ==========================
+   VERSION MOBILE
+========================== */
+@media screen and (max-width:768px){
+
+    .menu{
+        flex-direction:column;
+        gap:15px;
+        height:auto;
+        align-items:center;
+        padding:20px;
+    }
+
+    .premier,
+    .deuxieme,
+    .couvre{
+        height:auto;
+        padding:15px;
+    }
+
+    .cadre{
+        width:95%;
+        height:auto;
+        margin:auto;
+        padding:20px;
+    }
+
+    .conten{
+        flex-direction:column;
+        height:auto;
+    }
+
+    .gauche,
+    .droite{
+        width:100%;
+    }
+
+    .pag{
+        width:100%;
+        height:auto;
+    }
+
+    .cv{
+        width:100%;
+    }
+
+    .contneur,
+    .container{
+        width:95%;
+    }
+
+    .titre-home{
+        font-size:35px;
+    }
+
+    .description-home{
+        font-size:20px;
+    }
+
+    .hero-title{
+        font-size:30px;
+    }
+
+    .troisieme h1{
+        font-size:28px;
+    }
+
+    .section-title{
+        font-size:28px;
+    }
+
+    .pres{
+        font-size:20px;
+        text-align:center;
+    }
+
+    .zone-home,
+    .boite-texte{
+        min-height:100vh;
+        height:auto;
+    }
+
+    .search-box{
+        flex-direction:column;
+    }
+
+    .cas,
+    .ins{
+        width:100%;
+    }
+
+    .carte{
+        width:100%;
+        max-width:300px;
+        margin:auto;
+    }
+
+    .imag{
+        width:100%;
+        height:auto;
+    }
+
+    .slider{
+        width:95%;
+        height:auto;
+        margin:15px auto;
+    }
+
+    .product-image{
+        height:180px;
+    }
+
+    .tables{
+        display:block;
+        overflow-x:auto;
+    }
+
+    .hea{
+        height:auto;
+        padding:20px;
+    }
+
+    .tab{
+        border-spacing:10px;
+    }
+
+    .hero-text{
+        font-size:16px;
+    }
+
+    .texte-contact{
+        font-size:16px;
+        line-height:26px;
+    }
+
+    .info-contact{
+        font-size:16px;
+    }
+}
