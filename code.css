@@ -936,14 +936,14 @@ footer{
         flex-direction: row;
         display: flex;
         overflow-x:auto;
-        gap:15px;
+        gap:10px;
         white-space:nowrap;
     }
 
     .premier,
     .deuxieme,
     .couvre{
-        height:auto;
+         min-height:55px;
         padding:5px;
     }
 
