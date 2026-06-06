@@ -933,11 +933,11 @@ footer{
 @media screen and (max-width:768px){
 
     .menu{
-        flex-direction:column;
+        flex-direction: row;
+        display: flex;
+        overflow-x:auto;
         gap:15px;
-        height:auto;
-        align-items:center;
-        padding:20px;
+        white-space:nowrap;
     }
 
     .premier,
