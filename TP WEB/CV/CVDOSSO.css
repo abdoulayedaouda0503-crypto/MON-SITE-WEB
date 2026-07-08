@@ -1,0 +1,65 @@
+ *{
+        margin: 0;
+        padding: 0;
+    }
+    img{
+        border-radius:50% ;
+    }
+
+.header{
+    height: 200px;
+    border-bottom:2px solid rgb(5, 5, 46);
+    background-color: rgb(5, 5, 46);
+    border-radius: 50px 50px 0px 0px;
+}
+.contenu{
+    display:flex;
+    height:820px;
+}
+.gauche{
+    width:40%;
+    border-right:2px solid rgb(5, 5, 46);
+    background-color: rgb(212, 206, 206);
+}
+.droite{
+    width:60%;
+    background-color: #F5F0E6;
+    
+}
+.page{
+    height: 1050px;
+    width: 900px;
+    border: 2px solid rgb(5, 5, 46);
+    border-radius: 50px;
+}
+ table{
+ border-spacing: 50px;
+ }
+ .PREMIERS{
+    list-style-type: none;
+     margin-bottom: 50px;
+ }
+ li{
+    margin-bottom: 10px;
+    text-align: center;
+ }
+ .COMPETANCES{
+    list-style-position: inside;
+ }
+  td{
+    justify-content: center;
+    align-items: center;
+  }
+  .ligne{
+    width: 70% ;
+    height: 4px;
+    margin: 20px auto;
+    background-color: black;
+  }
+  .FORMATION{
+     list-style-position: inside;
+     list-style-type: none;
+  }
+  .mapage{
+    text-align: left;
+  }
